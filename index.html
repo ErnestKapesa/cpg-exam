@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CPG Programmer Exam</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div id="start-screen" class="screen">
+            <h1>CPG Programmer Exam</h1>
+            <p>Test your knowledge on HTML, CSS, JavaScript, and React Native</p>
+            <p>You have <span class="highlight">1 hour and 30 minutes</span> to complete the quiz</p>
+            <button id="start-btn" class="btn">Start Quiz</button>
+        </div>
+
+        <div id="quiz-screen" class="screen hidden">
+            <div class="quiz-header">
+                <div class="timer">
+                    <i class="fas fa-clock"></i> <span id="time-display">01:30:00</span>
+                </div>
+                <div class="progress">
+                    <span id="current-question">1</span>/<span id="total-questions">25</span>
+                </div>
+            </div>
+
+            <div class="quiz-content">
+                <h2 id="question-text">Question text will appear here</h2>
+                <div class="options-container">
+                    <div class="option">
+                        <input type="radio" name="option" id="option-a" class="option-input">
+                        <label for="option-a" class="option-label" id="option-a-text">Option A</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" name="option" id="option-b" class="option-input">
+                        <label for="option-b" class="option-label" id="option-b-text">Option B</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" name="option" id="option-c" class="option-input">
+                        <label for="option-c" class="option-label" id="option-c-text">Option C</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" name="option" id="option-d" class="option-input">
+                        <label for="option-d" class="option-label" id="option-d-text">Option D</label>
+                    </div>
+                </div>
+                <div class="button-container">
+                    <button id="prev-btn" class="btn">Previous Question</button>
+                    <button id="next-btn" class="btn">Next Question</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="results-screen" class="screen hidden">
+            <h1>Quiz Results</h1>
+            <div class="results-container">
+                <div class="score-circle">
+                    <div class="score-number" id="score-display">0</div>
+                    <div class="score-text">out of 25</div>
+                </div>
+                <div class="score-details">
+                    <p><i class="fas fa-check-circle correct-icon"></i> Correct: <span id="correct-count">0</span></p>
+                    <p><i class="fas fa-times-circle incorrect-icon"></i> Incorrect: <span id="incorrect-count">0</span></p>
+                    <p><i class="fas fa-percentage percentage-icon"></i> Percentage: <span id="percentage-score">0%</span></p>
+                </div>
+            </div>
+            <div class="message-container">
+                <h2 id="result-message">Congratulations! You are now a Programmer</h2>
+            </div>
+            <div class="answers-container">
+                <h3>Correct Answers:</h3>
+                <div id="answers-list">
+                    <!-- Answers will be populated here -->
+                </div>
+            </div>
+            <button id="restart-btn" class="btn">Restart Quiz</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
